@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline | Shadils Web Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #121212;
+            --text-orange: #ffa94d;
+            --dark-teal: #009688;
+            --comic-shadow: 3px 3px 0 #000;
+            --comic-stroke: 1px #000;
+        }
+
+        body,
+        html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Luckiest Guy', cursive;
+            background-color: var(--bg-color);
+            color: #eee;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .offline-container {
+            padding: 20px;
+            max-width: 400px;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(-1deg);
+            }
+
+            50% {
+                transform: translateY(-15px) rotate(1deg);
+            }
+        }
+
+        .icon-box {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            text-shadow: var(--comic-shadow);
+            -webkit-text-stroke: var(--comic-stroke);
+            color: var(--dark-teal);
+        }
+
+        h1 {
+            color: var(--text-orange);
+            font-size: 2.5rem;
+            text-transform: uppercase;
+            text-shadow: var(--comic-shadow);
+            -webkit-text-stroke: var(--comic-stroke);
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            line-height: 1.4;
+        }
+
+        .retry-btn {
+            background: var(--dark-teal);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            font-family: 'Luckiest Guy', cursive;
+            cursor: pointer;
+            box-shadow: 0 6px 0px #00675b;
+            transition: all 0.2s;
+            text-transform: uppercase;
+        }
+
+        .retry-btn:hover {
+            transform: translateY(-2px);
+            background: #00bfa5;
+            box-shadow: 0 8px 0px #00675b;
+        }
+
+        .retry-btn:active {
+            transform: translateY(2px);
+            box-shadow: 0 0px 0px #00675b;
+        }
+
+        .status-msg {
+            margin-top: 20px;
+            font-size: 0.8rem;
+            color: #888;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="offline-container">
+        <div class="icon-box">⚡</div>
+        <h1>POW! Offline!</h1>
+        <p>Your internet seems to have taken a hit. Don't worry, your messages are safe!</p>
+        <button class="retry-btn" onclick="window.location.reload()">Back to Chat</button>
+        <div class="status-msg">We'll automatically reconnect once you're back online.</div>
+    </div>
+</body>
+
+</html>

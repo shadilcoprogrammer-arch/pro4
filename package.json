@@ -1,0 +1,43 @@
+{
+  "name": "shadils-web-chat",
+  "version": "1.0.0",
+  "description": "Real-time chat with Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "npx cap copy",
+    "android": "npx cap open android",
+    "electron-start": "electron .",
+    "electron-build": "electron-builder"
+  },
+  "build": {
+    "appId": "com.shadils.webchat",
+    "win": {
+      "target": "portable",
+      "icon": "www/favicon.ico"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.0.2",
+    "@capacitor/cli": "^8.0.2",
+    "@capacitor/core": "^8.0.2",
+    "@capacitor/local-notifications": "^8.0.0",
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^12.6.2",
+    "cloudinary": "^1.41.3",
+    "dotenv": "^17.2.4",
+    "express": "^4.18.2",
+    "firebase-admin": "^13.6.1",
+    "multer": "^2.0.2",
+    "multer-storage-cloudinary": "^4.0.0",
+    "socket.io": "^4.7.2",
+    "web-push": "^3.6.7"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  }
+}
